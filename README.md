@@ -1,14 +1,15 @@
-# skimage-refs
+# Scikit-image reference library
 
-These are reference papers for algorithms implemented in scikit-image.
+This is a housing repository to get and add reference papers for algorithms
+implemented in scikit-image.
 
 Assume all these papers are copyright reserved by their authors or their
 publishers.  Do not share.
 
 The PDFs live in the Zotero group library
 <https://www.zotero.org/groups/6683409/skimage/library>.  Zotero stores the
-PDF bytes.  This repository stores the bibliography and the sync state, and
-[zotsync](https://github.com/scikit-image/zotsync) keeps the two in step.
+PDF bytes.  This repository stores the matching `.bib` file and the sync state,
+and [zotsync](https://github.com/scikit-image/zotsync) keeps the two in step.
 `zotsync pull` writes local copies of the PDFs into `papers/`, which git
 ignores.
 
@@ -22,16 +23,13 @@ ignores.
 
 ## Setup
 
-Install `zotsync` into a pyenv virtualenv pinned to this directory:
+Install `zotsync`:
 
 ```bash
-pyenv virtualenv skimage-refs
-echo skimage-refs > .python-version   # Ignored by git; overrides any parent pin.
 pip install -r requirements.txt
-pyenv rehash
 ```
 
-Without pyenv, install `zotsync` as a command on your `PATH`:
+Or:
 
 ```bash
 uv tool install git+https://github.com/scikit-image/zotsync
@@ -39,7 +37,7 @@ uv tool install git+https://github.com/scikit-image/zotsync
 pipx install git+https://github.com/scikit-image/zotsync
 ```
 
-`zotsync add` reads DOIs from PDFs with `pdftotext` from poppler
+`zotsync add` reads DOIs from PDFs with `pdftotext` from Poppler
 (`brew install poppler`, or your system's `poppler-utils` package).
 
 Create a Zotero API key with read, write, and file access to the skimage
@@ -62,9 +60,9 @@ Then download the PDFs:
 zotsync pull
 ```
 
-To send a contact address to doi.org, Crossref and OpenAlex when adding
-papers, set `email` in `zotsync.toml`.  The file is committed, so the address
-is shared with everyone who clones this repository.
+To send a contact address to doi.org, Crossref and OpenAlex when adding papers,
+set `email` in `zotsync.toml`.  The file is committed, so the address is shared
+with everyone who clones this repository.
 
 ## Use
 
