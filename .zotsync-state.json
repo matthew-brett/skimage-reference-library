@@ -1,0 +1,220 @@
+{
+  "items": {
+    "2FV59HCW": {
+      "md5": "f473cc6a236f39d96311903eab039722",
+      "parent": "KU8B8PC9",
+      "path": "papers/dorai1997cosmosa_representation.pdf"
+    },
+    "2G69M594": {
+      "md5": "856572c9a638250c1301e34a14f52c89",
+      "parent": "39S7VCJ7",
+      "path": "papers/bay2006surf_speeded.pdf"
+    },
+    "2GI6Q7WH": {
+      "md5": "727f00e4b3a3d3d8c36e97e384e88b82",
+      "parent": "BFKSDCBQ",
+      "path": "papers/yang2017automatic_segmentation.pdf"
+    },
+    "2IBJPEJF": {
+      "md5": "05af9545cfb61ac1c192ec278fbd55b1",
+      "parent": "MQV84V8N",
+      "path": "papers/rey_otero2016computing_exact.pdf"
+    },
+    "4FBK8ZPA": {
+      "md5": "86faa2f7577136387b4a72e62b0542b4",
+      "parent": "654N5935",
+      "path": "papers/elbashir2020evaluation_automatic.pdf"
+    },
+    "4P2CBTID": {
+      "md5": "814fff8a143d011929f3105a97030fb9",
+      "parent": "2EGMJP68",
+      "path": "papers/murphy2009largescale_evaluation.pdf"
+    },
+    "4USWAG5Q": {
+      "md5": "683a48be43d2fb0e9e5a5bbe10761ebe",
+      "parent": "8IRCAVZP",
+      "path": "papers/knuth1993note_digitized.pdf"
+    },
+    "5PI9CH88": {
+      "md5": "5b774e1b43c692d2184e02c1aed2468c",
+      "parent": "A2R3WWUM",
+      "path": "papers/bay2008speededup_robust.pdf"
+    },
+    "64DM2JVG": {
+      "md5": "ec904530fd381829c45e0ec8c8f26d18",
+      "parent": "HWGSM6WQ",
+      "path": "papers/frangi1998multiscale_vessel.pdf"
+    },
+    "69V2I5R2": {
+      "md5": "f6f24001f116c98f1b1db67e28a7c2a1",
+      "parent": "5CBJ3NPG",
+      "path": "papers/lindeberg1998feature_detection.pdf"
+    },
+    "753U4IW6": {
+      "md5": "c0ea0383b1cf9cd6eef6d2cd05d9c735",
+      "parent": "RVCEMBZK",
+      "path": "papers/bonde2013multi_scale.pdf"
+    },
+    "7PXSQ7VU": {
+      "md5": "1f97b268233835f799a2b3e054879b4d",
+      "parent": "7DUBIDQP",
+      "path": "papers/bresenham1987ambiguities_incremental.pdf"
+    },
+    "7SIE8HFA": {
+      "md5": "30e7a55b8a0c4a7d75bca43b70938282",
+      "parent": "BSPYH4DH",
+      "path": "papers/torralba2024foundations_computer_vision.pdf"
+    },
+    "88K2J9XB": {
+      "md5": "abfaf8ceda9aef2b749c030ae1c3a6cc",
+      "parent": "8WHJ8ZG6",
+      "path": "papers/sofka2006retinal_vessel.pdf"
+    },
+    "9AZ6H4BW": {
+      "md5": "3f40c5e3315761c3a6d5189c811b9803",
+      "parent": "F2XX5AII",
+      "path": "papers/viola2004robust_realtime.pdf"
+    },
+    "BICWAQBG": {
+      "md5": "2fe453dcfa3309efd2c1786c6e83e1d6",
+      "parent": "F5A6VKPV",
+      "path": "papers/lindeberg2024discrete_approximations.pdf"
+    },
+    "BZ2Z3T8Q": {
+      "md5": "b2aa88d74f4b6ef049d370e954c7863a",
+      "parent": "BGTJ26UJ",
+      "path": "papers/jerman2016enhancement_vascular.pdf"
+    },
+    "BZTRASZ3": {
+      "md5": "a4e66def4b42244fe6dc0a64968fbe90",
+      "parent": "3MN9FQSD",
+      "path": "papers/dorai1997shape_spectrum.pdf"
+    },
+    "CJMUPHRS": {
+      "md5": "0382a190759795ca35afc1b6fb18263b",
+      "parent": "EISFJX7M",
+      "path": "papers/yoshida2001threedimensional_computeraided.pdf"
+    },
+    "DIQVTN5U": {
+      "md5": "9a98a315c840aaf096ddc5dba04a4dcb",
+      "parent": "UIGS3ZFV",
+      "path": "papers/goncalves2016hessian_based.pdf"
+    },
+    "DX49HJES": {
+      "md5": "9c5dd68aaf6fcd1d39335dc50ba96d37",
+      "parent": "KXGIEHHS",
+      "path": "papers/evans2009notes_opensurf.pdf"
+    },
+    "E23UW4M2": {
+      "md5": "112ff7ca673000a71eb0e9188c98c405",
+      "parent": "SQZNA9RW",
+      "path": "papers/oyallon2015analysis_surf.pdf"
+    },
+    "E72PAM8V": {
+      "md5": "1112d09978c57c50c156addc30be4b49",
+      "parent": "RB88F5BX",
+      "path": "papers/worthington2001object_recognition.pdf"
+    },
+    "E7TXGG59": {
+      "md5": "9e634757be0e08ab34d47d7576ff6338",
+      "parent": "45HXXF4M",
+      "path": "papers/lindeberg1993discrete_derivative.pdf"
+    },
+    "F4REPE2X": {
+      "md5": "f098ebc604cc3612213758ab20943bf5",
+      "parent": "BL988VYZ",
+      "path": "papers/meijering2004design_validation.pdf"
+    },
+    "GP56B9VB": {
+      "md5": "f79e3c54424ca26bd0cd0c20c5730b9f",
+      "parent": "3A59UMG4",
+      "path": "papers/ng2015automatic_wrinkle.pdf"
+    },
+    "GQ992VJ9": {
+      "md5": "8937b452401931e055d9277493f897eb",
+      "parent": "8IBJH46N",
+      "path": "papers/burt1983laplacian_pyramid.pdf"
+    },
+    "GWWP4XRM": {
+      "md5": "6e5f8d1c3b2c3f1777633c4a13a52662",
+      "parent": "JA8IJWWC",
+      "path": "papers/burt1987laplacian_pyramid.pdf"
+    },
+    "HAKXHGAQ": {
+      "md5": "8cb569e37e005417c906474c3859882c",
+      "parent": "DCU8P2MJ",
+      "path": "papers/frangi1998multiscale_vessel-HAKXHGAQ.pdf"
+    },
+    "I5G9PSEK": {
+      "md5": "99412f28ee535f9f4a65c56950521c3e",
+      "parent": "I6HEDDIZ",
+      "path": "papers/zingl2016rasterizing_algorithm.pdf"
+    },
+    "I9GPZK6P": {
+      "md5": "01302bdecf34b21cb23dbf4c4a1dcd29",
+      "parent": "9FD5VHJN",
+      "path": "papers/yoshida2002computerized_detection.pdf"
+    },
+    "IGWVG9VE": {
+      "md5": "ffd27d6f92a9b0ce4dbdf4f5e1f15aef",
+      "parent": "UHK5BHAH",
+      "path": "papers/mobahi2016closed_form.pdf"
+    },
+    "M6ITTNQ4": {
+      "md5": "2187abb91fd9ef6a30afd8638522a2fd",
+      "parent": "3IWA39WM",
+      "path": "papers/ben_noah2024porespace_partitioning.pdf"
+    },
+    "MK7AD222": {
+      "md5": "2a4524ab6619b6a92e72c912eadc42fc",
+      "parent": "WM3KEIT2",
+      "path": "papers/lindeberg2025approximation_properties.pdf"
+    },
+    "NFTU6NT5": {
+      "md5": "30dca5715c5b028cb5e8ce05bb2cfa90",
+      "parent": "JS4VMCIF",
+      "path": "papers/lindeberg1998edge_detection.pdf"
+    },
+    "P6MVB327": {
+      "md5": "741d1a14d4a2f92b0528e2dffe1d2919",
+      "parent": "MQJBT6IB",
+      "path": "papers/lindeberg1990scalespace_discrete.pdf"
+    },
+    "QD3CQ2IX": {
+      "md5": "1adafeb2ce3e0a550e8475aed9c1febc",
+      "parent": "4TBZDQ25",
+      "path": "papers/majer2004influence_scale.pdf"
+    },
+    "QZEB97H8": {
+      "md5": "be83ef0d27cf838c56f19157ff459b81",
+      "parent": "SP7JZAWN",
+      "path": "papers/crow1984summedarea_tables.pdf"
+    },
+    "S2U7RRCR": {
+      "md5": "5169fa359163db74006d6e66782b92ab",
+      "parent": "D9QAPTJ3",
+      "path": "papers/farid2004differentiation_discrete.pdf"
+    },
+    "SSV2JMKS": {
+      "md5": "535234d90cc7a4913a565adae45dc1f9",
+      "parent": "5R5F5BU9",
+      "path": "papers/koenderink1992surface_shape.pdf"
+    },
+    "SV45UWZI": {
+      "md5": "302d6467b68aa2b8047252671643262a",
+      "parent": "4KWQ682S",
+      "path": "papers/lowe2004distinctive_image.pdf"
+    },
+    "V99KR2BT": {
+      "md5": "b6daa1b6a67fab1a1fc3eff762768fde",
+      "parent": "AHJF2WFM",
+      "path": "papers/fausett1994large_least.pdf"
+    },
+    "VHD3PBRN": {
+      "md5": "30e7a55b8a0c4a7d75bca43b70938282",
+      "parent": "ZC24TDRD",
+      "path": "papers/adelson2001lttitlegton_seeing.pdf"
+    }
+  },
+  "version": 172
+}

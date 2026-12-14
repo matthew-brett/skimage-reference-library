@@ -1,0 +1,6 @@
+# Machine-specific pyenv virtualenv name; see README.
+.python-version
+# PDF bytes stay in Zotero.  zotsync pull writes local copies here.
+papers/
+# For papers that should be added to the library.
+to_add/

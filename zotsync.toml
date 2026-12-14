@@ -1,0 +1,10 @@
+# zotsync configuration for the scikit-image reference library.
+# https://www.zotero.org/groups/6683409/skimage/library
+library = "groups/6683409"
+# Directory for local PDF copies (gitignored).
+dir = "papers"
+# BibTeX file for the library's top-level items.
+bib = "library.bib"
+# Optional contact address sent to doi.org, Crossref and OpenAlex by
+# `zotsync add`.  Uncomment and set it to an address you are happy to share.
+# email = "you@example.org"
